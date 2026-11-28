@@ -1,27 +1,27 @@
 {
-  "run_time": "2026-11-28T17:23:09.179463Z",
+  "run_time": "2026-11-28T21:11:22.400226Z",
   "first_run_date": "2026-11-01",
-  "days_with_success": 27,
+  "days_with_success": 28,
   "dates_requested": [
-    "2026-11-27"
+    "2026-11-28"
   ],
   "failed_dates": [],
   "items": 365,
   "new_today": [],
   "gone_today": [],
-  "games_logged": 1504,
+  "games_logged": 1529,
   "data_quality": {
     "ok": true,
     "issues": [],
-    "latest_date": "2026-11-27",
-    "history_rows": 9855,
-    "games_logged": 1504
+    "latest_date": "2026-11-28",
+    "history_rows": 10220,
+    "games_logged": 1529
   },
   "sources": [
     {
       "name": "ESPN Men's College Basketball Scoreboard",
       "ok": true,
-      "count": 55
+      "count": 76
     },
     {
       "name": "ESPN Men's College Basketball Rankings",
