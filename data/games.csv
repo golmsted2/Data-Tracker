@@ -1451,12 +1451,15 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-11-27,401925703,false,248,Houston,Big 12 Conference,77,2473,Oakland,Horizon League,46,248,2473,31,123
 2026-11-27,401920429,true,2752,Xavier,Big East Conference,71,258,Virginia,Atlantic Coast Conference,83,258,2752,12,154
 2026-11-27,401913531,false,356,Illinois,Big Ten Conference,116,98,Western Kentucky,Conference USA,76,356,98,40,192
+2026-11-27,401920535,true,2641,Texas Tech,Big 12 Conference,78,21,San Diego State,Pac-12 Conference,75,2641,21,3,153
 2026-11-27,401921717,true,26,UCLA,Big Ten Conference,75,46,Georgetown,Big East Conference,63,26,46,12,138
 2026-11-27,401921718,true,2608,Saint Mary's,West Coast Conference,73,251,Texas,Southeastern Conference,76,251,2608,3,149
+2026-11-27,401920534,true,97,Louisville,Atlantic Coast Conference,84,2633,Tennessee,Southeastern Conference,64,97,2633,20,148
 2026-11-27,401909789,false,2305,Kansas,Big 12 Conference,65,222,Villanova,Big East Conference,50,2305,222,15,115
 2026-11-27,401920533,true,2599,St. John's,Big East Conference,80,66,Iowa State,Big 12 Conference,75,2599,66,5,155
 2026-11-27,401921827,false,238,Vanderbilt,Southeastern Conference,111,2582,Southern,Southwestern Athletic Conference,56,238,2582,55,167
 2026-11-27,401920543,true,333,Alabama,Southeastern Conference,81,2390,Miami,Atlantic Coast Conference,87,2390,333,6,168
+2026-11-27,401920544,true,2250,Gonzaga,Pac-12 Conference,89,156,Creighton,Big East Conference,97,156,2250,8,186
 2026-11-27,401911030,false,84,Indiana,Big Ten Conference,93,189,Bowling Green,Mid-American Conference,57,84,189,36,150
 2026-11-27,401929288,true,154,Wake Forest,Atlantic Coast Conference,85,235,Memphis,American Athletic Conference,88,235,154,3,173
 2026-11-27,401920848,true,2335,Liberty,Conference USA,76,2900,St. Thomas,Summit League,67,2335,2900,9,143
@@ -1498,3 +1501,5 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-11-27,401922264,false,265,Washington State,Pac-12 Conference,69,70,Idaho,Big Sky Conference,61,265,70,8,130
 2026-11-27,401920737,false,77,Northwestern,Big Ten Conference,65,111,Northeastern,Coastal Athletic Association,61,77,111,4,126
 2026-11-27,401911524,true,302,UC Davis,Mountain West Conference,61,279,Pacific,West Coast Conference,78,279,302,17,139
+2026-11-27,401919033,false,96,Kentucky,Southeastern Conference,71,2724,Wichita State,American Athletic Conference,73,2724,96,2,144
+2026-11-27,401926783,true,55,Jacksonville State,Conference USA,69,2437,Omaha,Summit League,78,2437,55,9,147
