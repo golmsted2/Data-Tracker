@@ -1579,7 +1579,6 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-11-28,401917968,false,2000,Abilene Christian,United Athletic Conference,106,2163,Dallas Crusaders,Outside roster,62,2000,2163,44,168
 2026-11-28,401916308,true,135,Minnesota,Big Ten Conference,54,25,California,Atlantic Coast Conference,66,25,135,12,120
 2026-11-28,401917551,false,28,UC San Diego,Big West Conference,84,2351,Loyola Marymount,West Coast Conference,77,28,2351,7,161
-2026-11-29,401929182,true,278,Fresno State,Pac-12 Conference,81,2571,South Dakota State,Summit League,79,278,2571,2,160
 2026-11-29,401922232,false,248,Houston,Big 12 Conference,95,2511,Queens University,Atlantic Sun Conference,60,248,2511,35,155
 2026-11-29,401911189,true,2168,Dayton,Atlantic 10 Conference,78,235,Memphis,American Athletic Conference,70,2168,235,8,148
 2026-11-29,401923306,true,311,Maine,America East Conference,80,315,Niagara,Metro Conference,89,315,311,9,169
@@ -1626,3 +1625,7 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-11-29,401925067,false,326,Texas State,Pac-12 Conference,82,2447,Nicholls,Southland Conference,61,326,2447,21,143
 2026-11-29,401922213,false,2443,LSU New Orleans,Southland Conference,86,526,Florida Gulf Coast,Atlantic Sun Conference,95,526,2443,9,181
 2026-11-29,401916320,false,194,Ohio State,Big Ten Conference,93,288,Lipscomb,Atlantic Sun Conference,71,194,288,22,164
+2026-11-29,401929182,true,278,Fresno State,Pac-12 Conference,81,2571,South Dakota State,Summit League,79,278,2571,2,160
+2026-11-29,401925830,true,2181,Drake,Missouri Valley Conference,47,249,North Texas,American Athletic Conference,62,249,2181,15,109
+2026-11-29,401925898,false,264,Washington,Big Ten Conference,68,2450,Norfolk State,Mid-Eastern Athletic Conference,59,264,2450,9,127
+2026-11-29,401911348,false,2253,Grand Canyon,Mountain West Conference,91,2916,Incarnate Word,Southland Conference,71,2253,2916,20,162
