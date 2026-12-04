@@ -1766,3 +1766,32 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-02,401921066,false,2539,San Francisco,West Coast Conference,58,2439,UNLV,Mountain West Conference,75,2439,2539,17,133
 2026-12-02,401917556,false,2541,Santa Clara,West Coast Conference,101,278,Fresno State,Pac-12 Conference,76,2541,278,25,177
 2026-12-02,401911460,false,2440,Nevada,Mountain West Conference,79,279,Pacific,West Coast Conference,64,2440,279,15,143
+2026-12-03,401916292,false,84,Indiana,Big Ten Conference,88,2710,Western Illinois,Ohio Valley Conference,57,84,2710,31,145
+2026-12-03,401920696,false,261,Vermont,America East Conference,73,163,Princeton,Ivy League,78,163,261,5,151
+2026-12-03,401925752,false,2115,Central Connecticut,Northeast Conference,91,108838,Mitchell Mariners,Outside roster,47,2115,108838,44,138
+2026-12-03,401922225,false,2454,North Florida,Atlantic Sun Conference,67,233,South Dakota,Summit League,78,233,2454,11,145
+2026-12-03,401922056,false,2515,Radford,Big South Conference,147,3229,Virginia Lynchburg Dragons,Outside roster,59,2515,3229,88,206
+2026-12-03,401921143,false,2210,Elon,Coastal Athletic Association,78,256,James Madison,Sun Belt Conference,70,2210,256,8,148
+2026-12-03,401920203,false,2670,VCU,Atlantic 10 Conference,93,2154,Coppin State,Mid-Eastern Athletic Conference,55,2670,2154,38,148
+2026-12-03,401911281,false,2330,Le Moyne,Northeast Conference,59,2066,Binghamton,America East Conference,60,2066,2330,1,119
+2026-12-03,401911204,false,2230,Fordham,Atlantic 10 Conference,92,2595,St. Francis (IL) Fighting Saints,Outside roster,43,2230,2595,49,135
+2026-12-03,401926155,false,2546,Southeast Missouri State,Ohio Valley Conference,97,405,Mission Patriots,Outside roster,70,2546,405,27,167
+2026-12-03,401919206,false,2739,Green Bay,Horizon League,71,2459,Northern Illinois,Horizon League,74,2459,2739,3,145
+2026-12-03,401928626,false,2032,Arkansas State,Sun Belt Conference,89,2623,Missouri State,Conference USA,69,2032,2623,20,158
+2026-12-03,401928391,false,47,Howard,Mid-Eastern Athletic Conference,81,2755,Grambling,Southwestern Athletic Conference,71,47,2755,10,152
+2026-12-03,401925068,false,2447,Nicholls,Southland Conference,72,292,UT Rio Grande Valley,Southland Conference,77,292,2447,5,149
+2026-12-03,401920955,false,79,Southern Illinois,Missouri Valley Conference,84,265,Washington State,Pac-12 Conference,69,79,265,15,153
+2026-12-03,401920850,false,2900,St. Thomas,Summit League,106,121894,North Central (MN) Rams,Outside roster,44,2900,121894,62,150
+2026-12-03,401919207,false,270,Milwaukee,Horizon League,67,2750,Wright State,Horizon League,86,2750,270,19,153
+2026-12-03,401913419,false,2464,Northern Arizona,Big Sky Conference,62,149,Montana,Big Sky Conference,80,149,2464,18,142
+2026-12-03,401913417,false,2458,Northern Colorado,Big Sky Conference,76,70,Idaho,Big Sky Conference,74,2458,70,2,150
+2026-12-03,401911526,false,2449,North Dakota State,Summit League,95,302,UC Davis,Mountain West Conference,98,302,2449,3,193
+2026-12-03,401913418,false,253,Southern Utah,Big Sky Conference,70,304,Idaho State,Big Sky Conference,86,304,253,16,156
+2026-12-03,401913420,false,3101,Utah Tech,Big Sky Conference,82,2692,Weber State,Big Sky Conference,77,3101,2692,5,159
+2026-12-03,401917378,false,2934,Cal State Bakersfield,Big West Conference,72,2540,UC Santa Barbara,Big West Conference,67,2934,2540,5,139
+2026-12-03,401917379,false,2463,Cal State Northridge,Big West Conference,96,13,Cal Poly,Big West Conference,92,2463,13,4,188
+2026-12-03,401917376,false,300,UC Irvine,Big West Conference,87,27,UC Riverside,Big West Conference,78,300,27,9,165
+2026-12-03,401917375,false,299,Long Beach State,Big West Conference,80,3084,Utah Valley,Big West Conference,68,299,3084,12,148
+2026-12-03,401917374,false,2239,Cal State Fullerton,Big West Conference,94,16,Sacramento State,Big West Conference,84,2239,16,10,178
+2026-12-03,401913416,false,2502,Portland State,Big Sky Conference,86,331,Eastern Washington,Big Sky Conference,71,2502,331,15,157
+2026-12-03,401917377,false,28,UC San Diego,Big West Conference,77,2856,California Baptist,Big West Conference,83,2856,28,6,160
