@@ -12077,7 +12077,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-04,58,South Florida,ESPN Men's College Basketball Scoreboard,American Athletic Conference,9,6,3,0.666667,772,654,118,85.778,72.667,W3
 2026-12-04,59,Georgia Tech,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,9,6,3,0.666667,763,709,54,84.778,78.778,L1
 2026-12-04,61,Georgia,ESPN Men's College Basketball Scoreboard,Southeastern Conference,9,7,2,0.777778,747,657,90,83.0,73.0,W1
-2026-12-04,62,Hawai'i,ESPN Men's College Basketball Scoreboard,Mountain West Conference,7,4,3,0.571429,541,481,60,77.286,68.714,L1
+2026-12-04,62,Hawai'i,ESPN Men's College Basketball Scoreboard,Mountain West Conference,8,5,3,0.625,602,537,65,75.25,67.125,W1
 2026-12-04,66,Iowa State,ESPN Men's College Basketball Scoreboard,Big 12 Conference,8,5,3,0.625,625,502,123,78.125,62.75,W1
 2026-12-04,68,Boise State,ESPN Men's College Basketball Scoreboard,Pac-12 Conference,9,7,2,0.777778,844,684,160,93.778,76.0,W4
 2026-12-04,70,Idaho,ESPN Men's College Basketball Scoreboard,Big Sky Conference,9,4,5,0.444444,727,650,77,80.778,72.222,L2
@@ -12284,7 +12284,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-04,2348,Louisiana Tech,ESPN Men's College Basketball Scoreboard,Sun Belt Conference,9,5,4,0.555556,628,584,44,69.778,64.889,L2
 2026-12-04,2349,UMass Lowell,ESPN Men's College Basketball Scoreboard,America East Conference,10,6,4,0.6,737,664,73,73.7,66.4,L2
 2026-12-04,2350,Loyola Chicago,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,9,5,4,0.555556,677,600,77,75.222,66.667,W1
-2026-12-04,2351,Loyola Marymount,ESPN Men's College Basketball Scoreboard,West Coast Conference,9,5,4,0.555556,734,645,89,81.556,71.667,L1
+2026-12-04,2351,Loyola Marymount,ESPN Men's College Basketball Scoreboard,West Coast Conference,10,5,5,0.5,790,706,84,79.0,70.6,L2
 2026-12-04,2352,Loyola Maryland,ESPN Men's College Basketball Scoreboard,Patriot League,8,2,6,0.25,517,609,-92,64.625,76.125,L1
 2026-12-04,2363,Manhattan,ESPN Men's College Basketball Scoreboard,Metro Conference,10,3,7,0.3,679,771,-92,67.9,77.1,L2
 2026-12-04,2368,Marist,ESPN Men's College Basketball Scoreboard,Metro Conference,8,3,5,0.375,498,540,-42,62.25,67.5,L2
