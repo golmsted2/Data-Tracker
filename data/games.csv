@@ -1795,4 +1795,23 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-03,401917374,false,2239,Cal State Fullerton,Big West Conference,94,16,Sacramento State,Big West Conference,84,2239,16,10,178
 2026-12-03,401913416,false,2502,Portland State,Big Sky Conference,86,331,Eastern Washington,Big Sky Conference,71,2502,331,15,157
 2026-12-03,401917377,false,28,UC San Diego,Big West Conference,77,2856,California Baptist,Big West Conference,83,2856,28,6,160
+2026-12-04,401913532,true,356,Illinois,Big Ten Conference,90,41,UConn,Big East Conference,68,356,41,22,158
+2026-12-04,401909569,false,150,Duke,Atlantic Coast Conference,78,108,Harvard,Ivy League,46,150,108,32,124
 2026-12-04,401926079,false,2504,Prairie View A&M,Southwestern Athletic Conference,87,2299,Jarvis Christian Bulldogs,Outside roster,38,2504,2299,49,125
+2026-12-04,401924706,false,2441,New Haven,Northeast Conference,64,171,Columbia,Ivy League,79,171,2441,15,143
+2026-12-04,401911708,true,2634,Tennessee State,Ohio Valley Conference,64,2755,Grambling,Southwestern Athletic Conference,56,2634,2755,8,120
+2026-12-04,401911314,false,2803,Bryant,America East Conference,64,225,Brown,Ivy League,67,225,2803,3,131
+2026-12-04,401920925,false,315,Niagara,Metro Conference,71,116,Mount St. Mary's,Metro Conference,64,315,116,7,135
+2026-12-04,401924812,false,2561,Siena,Metro Conference,78,2771,Merrimack,Metro Conference,75,2561,2771,3,153
+2026-12-04,401924797,false,2368,Marist,Metro Conference,54,2529,Sacred Heart,Metro Conference,63,2529,2368,9,117
+2026-12-04,401924765,false,2217,Fairfield,Metro Conference,81,2363,Manhattan,Metro Conference,70,2217,2363,11,151
+2026-12-04,401921193,false,314,Iona,Metro Conference,86,2514,Quinnipiac,Metro Conference,82,314,2514,4,168
+2026-12-04,401920416,false,2272,High Point,Big South Conference,79,2681,Wagner,Northeast Conference,46,2272,2681,33,125
+2026-12-04,401920281,false,2099,Canisius,Metro Conference,59,2520,Rider,Metro Conference,70,2520,2099,11,129
+2026-12-04,401919763,false,161,Fairleigh Dickinson,Northeast Conference,78,322,Lafayette,Patriot League,74,161,322,4,152
+2026-12-04,401909801,false,2550,Seton Hall,Big East Conference,72,2306,Kansas State,Big 12 Conference,57,2550,2306,15,129
+2026-12-04,401927393,false,2350,Loyola Chicago,Atlantic 10 Conference,86,2042,Augustana (IL) Vikings,Outside roster,46,2350,2042,40,132
+2026-12-04,401927390,false,2460,Northern Iowa,Missouri Valley Conference,82,2685,Wartburg Knights,Outside roster,62,2460,2685,20,144
+2026-12-04,401925832,false,249,North Texas,American Athletic Conference,76,71,Bradley,Missouri Valley Conference,49,249,71,27,125
+2026-12-04,401921099,false,242,Rice,American Athletic Conference,79,2534,Sam Houston,Conference USA,71,242,2534,8,150
+2026-12-04,401925899,true,2450,Norfolk State,Mid-Eastern Athletic Conference,70,50,Florida A&M,Southwestern Athletic Conference,59,2450,50,11,129
