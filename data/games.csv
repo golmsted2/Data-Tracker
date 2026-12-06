@@ -1937,3 +1937,6 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-05,401911474,false,23,San José State,Mountain West Conference,62,2547,Seattle U,West Coast Conference,73,2547,23,11,135
 2026-12-05,401917384,false,300,UC Irvine,Big West Conference,77,28,UC San Diego,Big West Conference,57,300,28,20,134
 2026-12-05,401909765,false,38,Colorado,Big 12 Conference,75,36,Colorado State,Pac-12 Conference,60,38,36,15,135
+2026-12-06,401906776,false,57,Florida,Southeastern Conference,87,261,Vermont,America East Conference,47,57,261,40,134
+2026-12-06,401921881,false,194,Ohio State,Big Ten Conference,65,120,Maryland,Big Ten Conference,66,120,194,1,131
+2026-12-06,401921822,false,2579,South Carolina,Southeastern Conference,64,2630,UT Martin,Ohio Valley Conference,57,2579,2630,7,121
