@@ -1939,6 +1939,8 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-05,401909765,false,38,Colorado,Big 12 Conference,75,36,Colorado State,Pac-12 Conference,60,38,36,15,135
 2026-12-06,401906776,false,57,Florida,Southeastern Conference,87,261,Vermont,America East Conference,47,57,261,40,134
 2026-12-06,401909791,true,142,Missouri,Southeastern Conference,64,2305,Kansas,Big 12 Conference,97,2305,142,33,161
+2026-12-06,401906855,true,2633,Tennessee,Southeastern Conference,78,152,NC State,Atlantic Coast Conference,79,152,2633,1,157
+2026-12-06,401918059,false,25,California,Atlantic Coast Conference,70,238,Vanderbilt,Southeastern Conference,87,238,25,17,157
 2026-12-06,401921881,false,194,Ohio State,Big Ten Conference,65,120,Maryland,Big Ten Conference,66,120,194,1,131
 2026-12-06,401921822,false,2579,South Carolina,Southeastern Conference,64,2630,UT Martin,Ohio Valley Conference,57,2579,2630,7,121
 2026-12-06,401924766,false,2771,Merrimack,Metro Conference,67,2217,Fairfield,Metro Conference,60,2771,2217,7,127
@@ -1975,3 +1977,4 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-06,401917561,false,24,Stanford,Atlantic Coast Conference,62,279,Pacific,West Coast Conference,49,24,279,13,111
 2026-12-06,401929037,false,2441,New Haven,Northeast Conference,88,2380,Medgar Evers Cougars,Outside roster,45,2441,2380,43,133
 2026-12-06,401917907,false,2698,West Georgia,United Athletic Conference,92,124721,Life University Running Eagles,Outside roster,56,2698,124721,36,148
+2026-12-06,401925868,false,2623,Missouri State,Conference USA,50,202,Tulsa,American Athletic Conference,75,202,2623,25,125
