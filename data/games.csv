@@ -2108,3 +2108,14 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-09,401917564,false,2608,Saint Mary's,West Coast Conference,77,166,New Mexico State,Conference USA,73,2608,166,4,150
 2026-12-09,401911461,false,2440,Nevada,Mountain West Conference,78,2351,Loyola Marymount,West Coast Conference,68,2440,2351,10,146
 2026-12-09,401929006,false,62,Hawai'i,Mountain West Conference,92,2267,Hawaiʻi Hilo Vulcans,Outside roster,70,62,2267,22,162
+2026-12-10,401917565,false,2501,Portland,West Coast Conference,88,2320,Lamar,Southland Conference,79,2501,2320,9,167
+2026-12-10,401926205,false,2678,VMI,Southern Conference,89,495,Bluefield Ramblin' Rams,Outside roster,46,2678,495,43,135
+2026-12-10,401924269,false,2287,Illinois State,Missouri Valley Conference,78,299,Long Beach State,Big West Conference,54,2287,299,24,132
+2026-12-10,401921110,false,91,Bellarmine,Atlantic Sun Conference,80,2589,Spalding Pelicans,Outside roster,44,91,2589,36,124
+2026-12-10,401920926,false,2154,Coppin State,Mid-Eastern Athletic Conference,63,116,Mount St. Mary's,Metro Conference,60,2154,116,3,123
+2026-12-10,401920697,false,2771,Merrimack,Metro Conference,74,261,Vermont,America East Conference,84,261,2771,10,158
+2026-12-10,401920385,false,259,Virginia Tech,Atlantic Coast Conference,83,2379,Maryland Eastern Shore,Mid-Eastern Athletic Conference,51,259,2379,32,134
+2026-12-10,401918459,false,48,Delaware,Conference USA,84,2729,William & Mary,Coastal Athletic Association,69,48,2729,15,153
+2026-12-10,401911206,false,2230,Fordham,Atlantic 10 Conference,77,2803,Bryant,America East Conference,60,2230,2803,17,137
+2026-12-10,401909778,false,2294,Iowa,Big Ten Conference,61,66,Iowa State,Big 12 Conference,73,66,2294,12,134
+2026-12-10,401925034,false,2377,McNeese,Southland Conference,83,2572,Southern Miss,Sun Belt Conference,68,2377,2572,15,151
