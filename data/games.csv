@@ -2343,3 +2343,6 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-15,401909767,false,38,Colorado,Big 12 Conference,99,13,Cal Poly,Big West Conference,79,38,13,20,178
 2026-12-15,401909734,false,154,Wake Forest,Atlantic Coast Conference,96,2241,Gardner-Webb,Big South Conference,61,154,2241,35,157
 2026-12-15,401917574,false,2547,Seattle U,West Coast Conference,81,2046,Austin Peay,United Athletic Conference,61,2547,2046,20,142
+2026-12-16,401928400,false,2029,Arkansas-Pine Bluff,Southwestern Athletic Conference,128,3120,Ecclesia Royals,Outside roster,70,2029,3120,58,198
+2026-12-16,401926786,false,55,Jacksonville State,Conference USA,93,2890,Reinhardt Eagles,Outside roster,50,55,2890,43,143
+2026-12-16,401921101,false,242,Rice,American Athletic Conference,74,128256,College of Biblical Studies Ambassadors,Outside roster,64,242,128256,10,138
