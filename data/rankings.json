@@ -1,6 +1,6 @@
 {
   "source": "ESPN Men's College Basketball Rankings",
-  "fetched_at": "2026-12-15T06:09:48.331435Z",
+  "fetched_at": "2026-12-16T04:07:33.003154Z",
   "season": "2026-27",
   "week": "Week 7",
   "polls": [
@@ -63,7 +63,7 @@
           "first_place_votes": 3,
           "team_id": "99",
           "team": "LSU",
-          "record": "11-0",
+          "record": "10-0",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
         },
         {
@@ -380,7 +380,7 @@
           "first_place_votes": 0,
           "team_id": "99",
           "team": "LSU",
-          "record": "11-0",
+          "record": "10-0",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
         },
         {
