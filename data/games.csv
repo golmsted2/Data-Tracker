@@ -2414,6 +2414,8 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-17,401911528,false,302,UC Davis,Mountain West Conference,83,304,Idaho State,Big Sky Conference,58,302,304,25,141
 2026-12-17,401906812,false,201,Oklahoma,Southeastern Conference,100,2296,Jackson State,Southwestern Athletic Conference,58,201,2296,42,158
 2026-12-17,401921172,false,204,Oregon State,Pac-12 Conference,107,325,Cleveland State,Horizon League,76,204,325,31,183
-2026-12-18,401928401,false,2029,Arkansas-Pine Bluff,Southwestern Athletic Conference,109,3134,Champion Christian Tigers,Outside roster,56,2029,3134,53,165
 2026-12-18,401920755,false,2754,Youngstown State,Horizon League,127,130195,Penn State Shenango Nittany Lions,Outside roster,56,2754,130195,71,183
+2026-12-18,401928401,false,2029,Arkansas-Pine Bluff,Southwestern Athletic Conference,109,3134,Champion Christian Tigers,Outside roster,56,2029,3134,53,165
 2026-12-18,401925825,false,82,UIC,Missouri Valley Conference,63,2429,Charlotte,American Athletic Conference,67,2429,82,4,130
+2026-12-18,401911386,false,2127,Charleston Southern,Big South Conference,102,2496,Piedmont Lions,Outside roster,65,2127,2496,37,167
+2026-12-18,401911235,true,2350,Loyola Chicago,Atlantic 10 Conference,72,2226,Florida Atlantic,American Athletic Conference,50,2350,2226,22,122
