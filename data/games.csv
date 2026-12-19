@@ -2455,9 +2455,10 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-18,401917577,false,2608,Saint Mary's,West Coast Conference,83,314,Iona,Metro Conference,75,2608,314,8,158
 2026-12-18,401911477,false,24,Stanford,Atlantic Coast Conference,61,23,San José State,Mountain West Conference,55,24,23,6,116
 2026-12-18,401917578,false,279,Pacific,West Coast Conference,88,2582,Southern,Southwestern Athletic Conference,83,279,2582,5,171
-2026-12-19,401918954,false,97,Louisville,Atlantic Coast Conference,61,2199,Eastern Michigan,Mid-American Conference,55,97,2199,6,116
-2026-12-19,401928820,false,2870,Purdue Fort Wayne,Horizon League,96,131630,Kuyper Cougars,Outside roster,44,2870,131630,52,140
+2026-12-19,401924862,false,26,UCLA,Big Ten Conference,114,2514,Quinnipiac,Metro Conference,46,26,2514,68,160
 2026-12-19,401909793,true,194,Ohio State,Big Ten Conference,82,2305,Kansas,Big 12 Conference,90,2305,194,8,172
+2026-12-19,401920883,false,30,USC,Big Ten Conference,97,294,Jacksonville,Atlantic Sun Conference,52,30,294,45,149
+2026-12-19,401909735,true,154,Wake Forest,Atlantic Coast Conference,69,277,West Virginia,Big 12 Conference,83,277,154,14,152
 2026-12-19,401920571,false,46,Georgetown,Big East Conference,66,2550,Seton Hall,Big East Conference,69,2550,46,3,135
 2026-12-19,401919741,false,233,South Dakota,Summit League,71,2130,Chicago State,Northeast Conference,53,233,2130,18,124
 2026-12-19,401911268,false,179,St. Bonaventure,Atlantic 10 Conference,64,2385,Mercyhurst,Northeast Conference,67,2385,179,3,131
@@ -2470,3 +2471,45 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-19,401911825,false,2643,The Citadel,Southern Conference,57,2635,Tennessee Tech,Southern Conference,109,2635,2643,52,166
 2026-12-19,401911059,false,113,Massachusetts,Mid-American Conference,69,284,Stonehill,Northeast Conference,57,113,284,12,126
 2026-12-19,401911058,false,193,Miami (OH),Mid-American Conference,85,2050,Ball State,Mid-American Conference,54,193,2050,31,139
+2026-12-19,401918954,false,97,Louisville,Atlantic Coast Conference,61,2199,Eastern Michigan,Mid-American Conference,55,97,2199,6,116
+2026-12-19,401928820,false,2870,Purdue Fort Wayne,Horizon League,96,131630,Kuyper Cougars,Outside roster,44,2870,131630,52,140
+2026-12-19,401925861,false,218,Temple,American Athletic Conference,85,2750,Wright State,Horizon League,78,218,2750,7,163
+2026-12-19,401925843,false,2261,Hampton,Coastal Athletic Association,58,2379,Maryland Eastern Shore,Mid-Eastern Athletic Conference,49,2261,2379,9,107
+2026-12-19,401922215,false,526,Florida Gulf Coast,Atlantic Sun Conference,99,2627,Tarleton State,United Athletic Conference,68,526,2627,31,167
+2026-12-19,401922058,false,350,UNC Wilmington,Coastal Athletic Association,92,2515,Radford,Big South Conference,64,350,2515,28,156
+2026-12-19,401921247,false,2426,Navy,Patriot League,60,2506,Presbyterian,Big South Conference,71,2506,2426,11,131
+2026-12-19,401920200,false,2603,Saint Joseph's,Atlantic 10 Conference,72,2154,Coppin State,Mid-Eastern Athletic Conference,56,2603,2154,16,128
+2026-12-19,401918999,false,58,South Florida,American Athletic Conference,82,338,Kennesaw State,Conference USA,90,338,58,8,172
+2026-12-19,401917973,false,56,Stetson,Atlantic Sun Conference,87,2000,Abilene Christian,United Athletic Conference,84,56,2000,3,171
+2026-12-19,401917909,false,2698,West Georgia,United Athletic Conference,74,2697,West Florida,Atlantic Sun Conference,66,2698,2697,8,140
+2026-12-19,401911828,false,236,Chattanooga,Southern Conference,73,2382,Mercer,Southern Conference,79,2382,236,6,152
+2026-12-19,401911057,false,195,Ohio,Mid-American Conference,79,2084,Buffalo,Mid-American Conference,73,195,2084,6,152
+2026-12-19,401911056,false,2006,Akron,Mid-American Conference,91,189,Bowling Green,Mid-American Conference,77,2006,189,14,168
+2026-12-19,401929203,false,326,Texas State,Pac-12 Conference,102,2640,Texas Southern,Southwestern Athletic Conference,55,326,2640,47,157
+2026-12-19,401917174,false,213,Penn State,Big Ten Conference,68,322,Lafayette,Patriot League,45,213,322,23,113
+2026-12-19,401912714,true,153,North Carolina,Atlantic Coast Conference,74,96,Kentucky,Southeastern Conference,105,96,153,31,179
+2026-12-19,401926738,false,2630,UT Martin,Ohio Valley Conference,125,3134,Champion Christian Tigers,Outside roster,35,2630,3134,90,160
+2026-12-19,401922052,false,2344,Longwood,Big South Conference,90,2415,Morgan State,Mid-Eastern Athletic Conference,68,2344,2415,22,158
+2026-12-19,401921102,false,2172,Denver,West Coast Conference,83,242,Rice,American Athletic Conference,81,2172,242,2,164
+2026-12-19,401921015,false,140,Kansas City,Summit League,80,2815,Lindenwood,Ohio Valley Conference,75,140,2815,5,155
+2026-12-19,401920919,false,2459,Northern Illinois,Horizon League,73,2197,Eastern Illinois,Ohio Valley Conference,54,2459,2197,19,127
+2026-12-19,401920207,true,344,Mississippi State,Southeastern Conference,90,2670,VCU,Atlantic 10 Conference,86,344,2670,4,176
+2026-12-19,401917957,false,2046,Austin Peay,United Athletic Conference,65,91,Bellarmine,Atlantic Sun Conference,72,91,2046,7,137
+2026-12-19,401911954,false,2572,Southern Miss,Sun Belt Conference,55,256,James Madison,Sun Belt Conference,83,256,2572,28,138
+2026-12-19,401911953,false,2032,Arkansas State,Sun Belt Conference,93,290,Georgia Southern,Sun Belt Conference,69,2032,290,24,162
+2026-12-19,401902286,true,2086,Butler,Big East Conference,76,59,Georgia Tech,Atlantic Coast Conference,68,2086,59,8,144
+2026-12-19,401920081,true,119,Towson,Coastal Athletic Association,56,2244,George Mason,Atlantic 10 Conference,66,2244,119,10,122
+2026-12-19,401918975,true,2439,UNLV,Mountain West Conference,68,2567,SMU,Atlantic Coast Conference,73,2567,2439,5,141
+2026-12-19,401924748,false,43,Yale,Ivy League,100,2990,St. Joseph's Brooklyn Bears,Outside roster,50,43,2990,50,150
+2026-12-19,401923320,false,2182,Drexel,Coastal Athletic Association,74,399,UAlbany,America East Conference,69,2182,399,5,143
+2026-12-19,401922237,false,2453,North Alabama,United Athletic Conference,68,2511,Queens University,Atlantic Sun Conference,84,2511,2453,16,152
+2026-12-19,401920803,true,2,Auburn,Southeastern Conference,60,275,Wisconsin,Big Ten Conference,74,275,2,14,134
+2026-12-19,401911955,false,309,Louisiana,Sun Belt Conference,75,276,Marshall,Sun Belt Conference,69,309,276,6,144
+2026-12-19,401911951,false,2348,Louisiana Tech,Sun Belt Conference,47,2026,App State,Sun Belt Conference,51,2026,2348,4,98
+2026-12-19,401911827,false,231,Furman,Southern Conference,78,2717,Western Carolina,Southern Conference,60,231,2717,18,138
+2026-12-19,401911826,false,2193,East Tennessee State,Southern Conference,73,2430,UNC Greensboro,Southern Conference,67,2193,2430,6,140
+2026-12-19,401924958,false,2277,Houston Christian,Southland Conference,91,2443,LSU New Orleans,Southland Conference,67,2277,2443,24,158
+2026-12-19,401920768,false,2634,Tennessee State,Ohio Valley Conference,81,2010,Alabama A&M,Southwestern Athletic Conference,63,2634,2010,18,144
+2026-12-19,401920407,true,2116,UCF,Big 12 Conference,68,259,Virginia Tech,Atlantic Coast Conference,69,259,2116,1,137
+2026-12-19,401920353,false,278,Fresno State,Pac-12 Conference,68,16,Sacramento State,Big West Conference,88,16,278,20,156
+2026-12-19,401911952,false,2653,Troy,Sun Belt Conference,71,324,Coastal Carolina,Sun Belt Conference,86,324,2653,15,157
