@@ -2544,7 +2544,25 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-19,401917581,false,2351,Loyola Marymount,West Coast Conference,59,2934,Cal State Bakersfield,Big West Conference,73,2934,2351,14,132
 2026-12-19,401920302,false,2463,Cal State Northridge,Big West Conference,123,3167,La Sierra Golden Eagles,Outside roster,65,2463,3167,58,188
 2026-12-19,401909756,true,264,Washington,Big Ten Conference,70,239,Baylor,Big 12 Conference,79,239,264,9,149
+2026-12-20,401920433,true,258,Virginia,Atlantic Coast Conference,70,41,UConn,Big East Conference,59,258,41,11,129
+2026-12-20,401909703,true,52,Florida State,Atlantic Coast Conference,70,248,Houston,Big 12 Conference,81,248,52,11,151
 2026-12-20,401920928,false,116,Mount St. Mary's,Metro Conference,122,3164,Central Penn Knights,Outside roster,37,116,3164,85,159
 2026-12-20,401920779,false,2142,Colgate,Patriot League,102,2561,Siena,Metro Conference,82,2142,2561,20,184
 2026-12-20,401912237,false,164,Rutgers,Big Ten Conference,85,349,Army,Patriot League,54,164,349,31,139
 2026-12-20,401909560,false,103,Boston College,Atlantic Coast Conference,82,2441,New Haven,Northeast Conference,46,103,2441,36,128
+2026-12-20,401923404,false,2349,UMass Lowell,America East Conference,61,104,Boston University,Patriot League,84,104,2349,23,145
+2026-12-20,401923313,false,160,New Hampshire,America East Conference,55,2363,Manhattan,Metro Conference,64,2363,160,9,119
+2026-12-20,401920910,false,2803,Bryant,America East Conference,99,48,Delaware,Conference USA,94,2803,48,5,193
+2026-12-20,401919045,true,197,Oklahoma State,Big 12 Conference,96,77,Northwestern,Big Ten Conference,71,197,77,25,167
+2026-12-20,401926760,false,2229,Florida International,Conference USA,93,2329,Lehigh,Patriot League,71,2229,2329,22,164
+2026-12-20,401924848,false,2184,Duquesne,Atlantic 10 Conference,76,315,Niagara,Metro Conference,79,315,2184,3,155
+2026-12-20,401922026,false,2449,North Dakota State,Summit League,89,304,Idaho State,Big Sky Conference,68,2449,304,21,157
+2026-12-20,401920756,false,2754,Youngstown State,Horizon League,104,2062,Bethany (WV) Bison,Outside roster,71,2754,2062,33,175
+2026-12-20,401920699,false,2523,Robert Morris,Horizon League,43,261,Vermont,America East Conference,74,261,2523,31,117
+2026-12-20,401920243,false,159,Dartmouth,Ivy League,89,2529,Sacred Heart,Metro Conference,63,159,2529,26,152
+2026-12-20,401916311,false,135,Minnesota,Big Ten Conference,113,2016,Alcorn State,Southwestern Athletic Conference,59,135,2016,54,172
+2026-12-20,401911207,false,2230,Fordham,Atlantic 10 Conference,75,2115,Central Connecticut,Northeast Conference,57,2230,2115,18,132
+2026-12-20,401906789,false,61,Georgia,Southeastern Conference,71,2241,Gardner-Webb,Big South Conference,50,61,2241,21,121
+2026-12-20,401926014,false,2393,Middle Tennessee,Conference USA,97,2370,UT Southern Firehawks,Outside roster,49,2393,2370,48,146
+2026-12-20,401918062,false,25,California,Atlantic Coast Conference,101,2582,Southern,Southwestern Athletic Conference,57,25,2582,44,158
+2026-12-20,401911259,false,139,Saint Louis,Atlantic 10 Conference,79,2296,Jackson State,Southwestern Athletic Conference,63,139,2296,16,142
