@@ -2459,9 +2459,12 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-19,401924862,false,26,UCLA,Big Ten Conference,114,2514,Quinnipiac,Metro Conference,46,26,2514,68,160
 2026-12-19,401909747,true,12,Arizona,Big 12 Conference,81,8,Arkansas,Southeastern Conference,72,12,8,9,153
 2026-12-19,401909793,true,194,Ohio State,Big Ten Conference,82,2305,Kansas,Big 12 Conference,90,2305,194,8,172
+2026-12-19,401920466,false,2599,St. John's,Big East Conference,72,305,DePaul,Big East Conference,61,2599,305,11,133
 2026-12-19,401920883,false,30,USC,Big Ten Conference,97,294,Jacksonville,Atlantic Sun Conference,52,30,294,45,149
+2026-12-19,401925870,true,202,Tulsa,American Athletic Conference,69,328,Utah State,Pac-12 Conference,80,328,202,11,149
 2026-12-19,401918964,true,145,Ole Miss,Southeastern Conference,84,152,NC State,Atlantic Coast Conference,66,145,152,18,150
 2026-12-19,401909735,true,154,Wake Forest,Atlantic Coast Conference,69,277,West Virginia,Big 12 Conference,83,277,154,14,152
+2026-12-19,401921677,true,21,San Diego State,Pac-12 Conference,70,252,BYU,Big 12 Conference,69,21,252,1,139
 2026-12-19,401920571,false,46,Georgetown,Big East Conference,66,2550,Seton Hall,Big East Conference,69,2550,46,3,135
 2026-12-19,401919741,false,233,South Dakota,Summit League,71,2130,Chicago State,Northeast Conference,53,233,2130,18,124
 2026-12-19,401911268,false,179,St. Bonaventure,Atlantic 10 Conference,64,2385,Mercyhurst,Northeast Conference,67,2385,179,3,131
@@ -2533,3 +2536,11 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-19,401920573,false,269,Marquette,Big East Conference,75,2752,Xavier,Big East Conference,53,269,2752,22,128
 2026-12-19,401921761,false,254,Utah,Big 12 Conference,68,2534,Sam Houston,Conference USA,79,2534,254,11,147
 2026-12-19,401921146,false,2210,Elon,Coastal Athletic Association,94,2410,Montreat Cavaliers,Outside roster,56,2210,2410,38,150
+2026-12-19,401917579,true,2547,Seattle U,West Coast Conference,78,265,Washington State,Pac-12 Conference,48,2547,265,30,126
+2026-12-19,401920572,false,156,Creighton,Big East Conference,86,222,Villanova,Big East Conference,77,156,222,9,163
+2026-12-19,401917945,false,198,Oral Roberts,Summit League,93,2110,Central Arkansas,United Athletic Conference,96,2110,198,3,189
+2026-12-19,401917580,false,2501,Portland,West Coast Conference,59,2751,Wyoming,Mountain West Conference,63,2751,2501,4,122
+2026-12-19,401918081,true,2132,Cincinnati,Big 12 Conference,63,228,Clemson,Atlantic Coast Conference,50,2132,228,13,113
+2026-12-19,401917581,false,2351,Loyola Marymount,West Coast Conference,59,2934,Cal State Bakersfield,Big West Conference,73,2934,2351,14,132
+2026-12-19,401920302,false,2463,Cal State Northridge,Big West Conference,123,3167,La Sierra Golden Eagles,Outside roster,65,2463,3167,58,188
+2026-12-19,401909756,true,264,Washington,Big Ten Conference,70,239,Baylor,Big 12 Conference,79,239,264,9,149
