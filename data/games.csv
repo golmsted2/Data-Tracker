@@ -2544,3 +2544,7 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-19,401917581,false,2351,Loyola Marymount,West Coast Conference,59,2934,Cal State Bakersfield,Big West Conference,73,2934,2351,14,132
 2026-12-19,401920302,false,2463,Cal State Northridge,Big West Conference,123,3167,La Sierra Golden Eagles,Outside roster,65,2463,3167,58,188
 2026-12-19,401909756,true,264,Washington,Big Ten Conference,70,239,Baylor,Big 12 Conference,79,239,264,9,149
+2026-12-20,401920928,false,116,Mount St. Mary's,Metro Conference,122,3164,Central Penn Knights,Outside roster,37,116,3164,85,159
+2026-12-20,401920779,false,2142,Colgate,Patriot League,102,2561,Siena,Metro Conference,82,2142,2561,20,184
+2026-12-20,401912237,false,164,Rutgers,Big Ten Conference,85,349,Army,Patriot League,54,164,349,31,139
+2026-12-20,401909560,false,103,Boston College,Atlantic Coast Conference,82,2441,New Haven,Northeast Conference,46,103,2441,36,128
