@@ -2544,8 +2544,10 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-19,401917581,false,2351,Loyola Marymount,West Coast Conference,59,2934,Cal State Bakersfield,Big West Conference,73,2934,2351,14,132
 2026-12-19,401920302,false,2463,Cal State Northridge,Big West Conference,123,3167,La Sierra Golden Eagles,Outside roster,65,2463,3167,58,188
 2026-12-19,401909756,true,264,Washington,Big Ten Conference,70,239,Baylor,Big 12 Conference,79,239,264,9,149
-2026-12-20,401920433,true,258,Virginia,Atlantic Coast Conference,70,41,UConn,Big East Conference,59,258,41,11,129
 2026-12-20,401909703,true,52,Florida State,Atlantic Coast Conference,70,248,Houston,Big 12 Conference,81,248,52,11,151
+2026-12-20,401920433,true,258,Virginia,Atlantic Coast Conference,70,41,UConn,Big East Conference,59,258,41,11,129
+2026-12-20,401919766,false,158,Nebraska,Big Ten Conference,99,161,Fairleigh Dickinson,Northeast Conference,57,158,161,42,156
+2026-12-20,401906858,false,2633,Tennessee,Southeastern Conference,62,2368,Marist,Metro Conference,33,2633,2368,29,95
 2026-12-20,401920928,false,116,Mount St. Mary's,Metro Conference,122,3164,Central Penn Knights,Outside roster,37,116,3164,85,159
 2026-12-20,401920779,false,2142,Colgate,Patriot League,102,2561,Siena,Metro Conference,82,2142,2561,20,184
 2026-12-20,401912237,false,164,Rutgers,Big Ten Conference,85,349,Army,Patriot League,54,164,349,31,139
@@ -2566,3 +2568,10 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-20,401926014,false,2393,Middle Tennessee,Conference USA,97,2370,UT Southern Firehawks,Outside roster,49,2393,2370,48,146
 2026-12-20,401918062,false,25,California,Atlantic Coast Conference,101,2582,Southern,Southwestern Athletic Conference,57,25,2582,44,158
 2026-12-20,401911259,false,139,Saint Louis,Atlantic 10 Conference,79,2296,Jackson State,Southwestern Athletic Conference,63,139,2296,16,142
+2026-12-20,401925891,false,2458,Northern Colorado,Big Sky Conference,92,2518,Regis University Rangers,Outside roster,44,2458,2518,48,136
+2026-12-20,401925835,false,249,North Texas,American Athletic Conference,62,2065,Bethune-Cookman,Southwestern Athletic Conference,66,2065,249,4,128
+2026-12-20,401920360,false,108,Harvard,Ivy League,58,94,Northern Kentucky,Horizon League,66,94,108,8,124
+2026-12-20,401925920,false,2483,Oregon,Big Ten Conference,86,2502,Portland State,Big Sky Conference,76,2483,2502,10,162
+2026-12-20,401920163,false,2239,Cal State Fullerton,Big West Conference,96,3101,Utah Tech,Big Sky Conference,74,2239,3101,22,170
+2026-12-20,401925884,false,147,Montana State,Big Sky Conference,82,155,North Dakota,Summit League,55,147,155,27,137
+2026-12-20,401923266,true,36,Colorado State,Pac-12 Conference,96,2226,Florida Atlantic,American Athletic Conference,74,36,2226,22,170
