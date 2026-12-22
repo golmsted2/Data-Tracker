@@ -2581,11 +2581,11 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-20,401911236,true,2350,Loyola Chicago,Atlantic 10 Conference,86,2440,Nevada,Mountain West Conference,89,2440,2350,3,175
 2026-12-20,401930158,false,2638,UTEP,Mountain West Conference,80,47,Howard,Mid-Eastern Athletic Conference,67,2638,47,13,147
 2026-12-20,401929008,false,62,Hawai'i,Mountain West Conference,70,300,UC Irvine,Big West Conference,72,300,62,2,142
-2026-12-21,401909748,false,12,Arizona,Big 12 Conference,91,2459,Northern Illinois,Horizon League,60,12,2459,31,151
 2026-12-21,401906874,false,251,Texas,Southeastern Conference,117,2504,Prairie View A&M,Southwestern Athletic Conference,55,251,2504,62,172
 2026-12-21,401909692,true,2641,Texas Tech,Big 12 Conference,48,150,Duke,Atlantic Coast Conference,68,150,2641,20,116
 2026-12-21,401921829,false,238,Vanderbilt,Southeastern Conference,93,270,Milwaukee,Horizon League,62,238,270,31,155
 2026-12-21,401906777,false,57,Florida,Southeastern Conference,109,50,Florida A&M,Southwestern Athletic Conference,48,57,50,61,157
+2026-12-21,401909748,false,12,Arizona,Big 12 Conference,91,2459,Northern Illinois,Horizon League,60,12,2459,31,151
 2026-12-21,401911216,true,328,Utah State,Pac-12 Conference,66,45,George Washington,Atlantic 10 Conference,78,45,328,12,144
 2026-12-21,401921726,false,2390,Miami,Atlantic Coast Conference,97,2908,South Carolina Upstate,Big South Conference,69,2390,2908,28,166
 2026-12-21,401921771,false,277,West Virginia,Big 12 Conference,89,2569,South Carolina State,Mid-Eastern Athletic Conference,64,277,2569,25,153
@@ -2644,3 +2644,4 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-21,401942284,false,166,New Mexico State,Conference USA,121,131646,Nelson American Indian Warriors,Outside roster,56,166,131646,65,177
 2026-12-21,401922517,false,2287,Illinois State,Missouri Valley Conference,75,2057,Belmont,Missouri Valley Conference,67,2287,2057,8,142
 2026-12-21,401922036,false,149,Montana,Big Sky Conference,97,531,Providence (MT) Argonauts,Outside roster,52,149,531,45,149
+2026-12-21,401932059,false,2638,UTEP,Mountain West Conference,61,2309,Kent State,Mid-American Conference,65,2309,2638,4,126
