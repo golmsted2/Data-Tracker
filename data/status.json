@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-24T02:50:49.876649Z",
+  "run_time": "2026-12-24T16:09:24.152441Z",
   "first_run_date": "2026-11-01",
   "days_with_success": 53,
   "dates_requested": [
@@ -9,13 +9,13 @@
   "items": 365,
   "new_today": [],
   "gone_today": [],
-  "games_logged": 2741,
+  "games_logged": 2743,
   "data_quality": {
     "ok": true,
     "issues": [],
     "latest_date": "2026-12-23",
     "history_rows": 19345,
-    "games_logged": 2741
+    "games_logged": 2743
   },
   "sources": [
     {
