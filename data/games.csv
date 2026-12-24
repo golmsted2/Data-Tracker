@@ -2732,5 +2732,11 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-22,401917586,false,16,Sacramento State,Big West Conference,75,279,Pacific,West Coast Conference,83,279,16,8,158
 2026-12-22,401911529,false,2547,Seattle U,West Coast Conference,85,302,UC Davis,Mountain West Conference,71,2547,302,14,156
 2026-12-22,401925666,false,62,Hawai'i,Mountain West Conference,79,2011,Alabama State,Southwestern Athletic Conference,67,62,2011,12,146
+2026-12-23,401920578,false,41,UConn,Big East Conference,87,46,Georgetown,Big East Conference,63,41,46,24,150
 2026-12-23,401920874,false,2681,Wagner,Northeast Conference,71,2885,NJIT,America East Conference,69,2681,2885,2,140
 2026-12-23,401928827,false,2523,Robert Morris,Horizon League,74,195,Ohio,Mid-American Conference,92,195,2523,18,166
+2026-12-23,401929173,true,68,Boise State,Pac-12 Conference,61,167,New Mexico,Mountain West Conference,73,167,68,12,134
+2026-12-23,401920576,false,2086,Butler,Big East Conference,77,269,Marquette,Big East Conference,80,269,2086,3,157
+2026-12-23,401917589,true,204,Oregon State,Pac-12 Conference,85,2541,Santa Clara,West Coast Conference,100,2541,204,15,185
+2026-12-23,401920863,false,276,Marshall,Sun Belt Conference,105,2706,WVU Tech Golden Bears,Outside roster,60,276,2706,45,165
+2026-12-23,401911194,false,2168,Dayton,Atlantic 10 Conference,71,2545,SE Louisiana,Southland Conference,54,2168,2545,17,125
