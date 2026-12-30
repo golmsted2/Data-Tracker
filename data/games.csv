@@ -2781,8 +2781,12 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-28,401922027,false,304,Idaho State,Big Sky Conference,116,3218,Northwest Indian RedHawks,Outside roster,65,304,3218,51,181
 2026-12-28,401911530,false,302,UC Davis,Mountain West Conference,103,594,Pacific Union Pioneers,Outside roster,49,302,594,54,152
 2026-12-28,401924726,false,264,Washington,Big Ten Conference,85,172,Cornell,Ivy League,64,264,172,21,149
+2026-12-29,401913534,false,356,Illinois,Big Ten Conference,99,2547,Seattle U,West Coast Conference,76,356,2547,23,175
 2026-12-29,401925102,false,248,Houston,Big 12 Conference,95,357,Texas A&M-Corpus Christi,Southland Conference,58,248,357,37,153
 2026-12-29,401918095,false,228,Clemson,Atlantic Coast Conference,65,258,Virginia,Atlantic Coast Conference,74,258,228,9,139
+2026-12-29,401906778,false,57,Florida,Southeastern Conference,77,112358,Long Island University,Northeast Conference,48,57,112358,29,125
+2026-12-29,401909795,false,2305,Kansas,Big 12 Conference,93,2443,LSU New Orleans,Southland Conference,58,2305,2443,35,151
+2026-12-29,401906859,false,2633,Tennessee,Southeastern Conference,80,2450,Norfolk State,Mid-Eastern Athletic Conference,62,2633,2450,18,142
 2026-12-29,401923451,false,2349,UMass Lowell,America East Conference,85,108842,Emerson Lions,Outside roster,52,2349,108842,33,137
 2026-12-29,401922295,false,2427,UNC Asheville,Big South Conference,111,130241,Spartanburg Methodist Pioneers,Outside roster,48,2427,130241,63,159
 2026-12-29,401920911,false,48,Delaware,Conference USA,77,111179,Georgian Court Lions,Outside roster,56,48,111179,21,133
@@ -2791,3 +2795,37 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-29,401919855,false,159,Dartmouth,Ivy League,47,284,Stonehill,Northeast Conference,55,284,159,8,102
 2026-12-29,401919046,false,197,Oklahoma State,Big 12 Conference,87,2277,Houston Christian,Southland Conference,52,197,2277,35,139
 2026-12-29,401928847,false,195,Ohio,Mid-American Conference,109,131761,Bryant & Stratton (OH) Bobcats,Outside roster,63,195,131761,46,172
+2026-12-29,401911068,false,2117,Central Michigan,Mid-American Conference,92,2391,Michigan Dearborn Wolves,Outside roster,75,2117,2391,17,167
+2026-12-29,401929416,false,2640,Texas Southern,Southwestern Athletic Conference,89,130174,Texas A&M-San Antonio Jaguars,Outside roster,81,2640,130174,8,170
+2026-12-29,401921752,false,2132,Cincinnati,Big 12 Conference,94,2065,Bethune-Cookman,Southwestern Athletic Conference,59,2132,2065,35,153
+2026-12-29,401926137,false,164,Rutgers,Big Ten Conference,104,2169,Delaware State,Mid-Eastern Athletic Conference,51,164,2169,53,155
+2026-12-29,401921824,false,2579,South Carolina,Southeastern Conference,99,2569,South Carolina State,Mid-Eastern Athletic Conference,63,2579,2569,36,162
+2026-12-29,401921092,false,2378,UMBC,America East Conference,63,2154,Coppin State,Mid-Eastern Athletic Conference,75,2154,2378,12,138
+2026-12-29,401918093,false,52,Florida State,Atlantic Coast Conference,67,183,Syracuse,Atlantic Coast Conference,53,52,183,14,120
+2026-12-29,401911318,false,225,Brown,Ivy League,62,311,Maine,America East Conference,46,225,311,16,108
+2026-12-29,401911285,false,2066,Binghamton,America East Conference,88,2374,Marywood Pacers,Outside roster,59,2066,2374,29,147
+2026-12-29,401911065,false,189,Bowling Green,Mid-American Conference,99,486,Aquinas Saints,Outside roster,57,189,486,42,156
+2026-12-29,401925070,false,2447,Nicholls,Southland Conference,107,128256,College of Biblical Studies Ambassadors,Outside roster,81,2447,128256,26,188
+2026-12-29,401923321,false,399,UAlbany,America East Conference,75,171,Columbia,Ivy League,80,171,399,5,155
+2026-12-29,401916302,false,120,Maryland,Big Ten Conference,70,2515,Radford,Big South Conference,53,120,2515,17,123
+2026-12-29,401928844,false,193,Miami (OH),Mid-American Conference,102,2841,Union Commonwealth (KY) Bulldogs,Outside roster,61,193,2841,41,163
+2026-12-29,401928839,false,222,Villanova,Big East Conference,76,161,Fairleigh Dickinson,Northeast Conference,59,222,161,17,135
+2026-12-29,401926831,false,2275,Hofstra,Coastal Athletic Association,103,2404,Molloy Lions,Outside roster,46,2275,2404,57,149
+2026-12-29,401925753,false,2115,Central Connecticut,Northeast Conference,91,111948,Elms Blazers,Outside roster,54,2115,111948,37,145
+2026-12-29,401924916,false,2439,UNLV,Mountain West Conference,88,224,Westminster (UT) Griffins,Outside roster,62,2439,224,26,150
+2026-12-29,401924864,false,2520,Rider,Metro Conference,61,2514,Quinnipiac,Metro Conference,70,2514,2520,9,131
+2026-12-29,401924767,false,2217,Fairfield,Metro Conference,72,2561,Siena,Metro Conference,79,2561,2217,7,151
+2026-12-29,401922524,false,2057,Belmont,Missouri Valley Conference,58,2460,Northern Iowa,Missouri Valley Conference,69,2460,2057,11,127
+2026-12-29,401922521,false,282,Indiana State,Missouri Valley Conference,74,2181,Drake,Missouri Valley Conference,66,282,2181,8,140
+2026-12-29,401920929,false,116,Mount St. Mary's,Metro Conference,71,2368,Marist,Metro Conference,66,116,2368,5,137
+2026-12-29,401920700,false,261,Vermont,America East Conference,78,7933,Western New England Golden Bears,Outside roster,53,261,7933,25,131
+2026-12-29,401919792,false,2330,Le Moyne,Northeast Conference,125,131649,SUNY ESF Mighty Oaks,Outside roster,51,2330,131649,74,176
+2026-12-29,401911066,false,2050,Ball State,Mid-American Conference,117,3107,East West Phantoms,Outside roster,43,2050,3107,74,160
+2026-12-29,401909758,false,239,Baylor,Big 12 Conference,112,2400,Mississippi Valley State,Southwestern Athletic Conference,49,239,2400,63,161
+2026-12-29,401906790,false,61,Georgia,Southeastern Conference,106,2454,North Florida,Atlantic Sun Conference,61,61,2454,45,167
+2026-12-29,401925082,false,2617,Stephen F. Austin,Southland Conference,73,2466,Northwestern State,Southland Conference,74,2466,2617,1,147
+2026-12-29,401921196,false,2771,Merrimack,Metro Conference,64,314,Iona,Metro Conference,61,2771,314,3,125
+2026-12-29,401911479,false,23,San José State,Mountain West Conference,108,124946,Lincoln (CA) Oaklanders,Outside roster,48,23,124946,60,156
+2026-12-29,401919743,false,77,Northwestern,Big Ten Conference,83,2130,Chicago State,Northeast Conference,62,77,2130,21,145
+2026-12-29,401917593,false,2541,Santa Clara,West Coast Conference,139,2957,Dominican (CA) Penguins,Outside roster,70,2541,2957,69,209
+2026-12-29,401916312,false,135,Minnesota,Big Ten Conference,91,2636,UTSA,American Athletic Conference,56,135,2636,35,147
