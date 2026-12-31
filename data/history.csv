@@ -21555,7 +21555,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,41,UConn,ESPN Men's College Basketball Scoreboard,Big East Conference,12,8,4,0.666667,961,798,163,80.083,66.5,W1
 2026-12-30,43,Yale,ESPN Men's College Basketball Scoreboard,Ivy League,15,8,7,0.533333,1080,1009,71,72.0,67.267,L1
 2026-12-30,44,American University,ESPN Men's College Basketball Scoreboard,Patriot League,15,8,7,0.533333,1048,1047,1,69.867,69.8,W1
-2026-12-30,45,George Washington,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,14,12,2,0.857143,1147,882,265,81.929,63.0,W7
+2026-12-30,45,George Washington,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,15,13,2,0.866667,1245,975,270,83.0,65.0,W8
 2026-12-30,46,Georgetown,ESPN Men's College Basketball Scoreboard,Big East Conference,15,10,5,0.666667,1242,1134,108,82.8,75.6,W1
 2026-12-30,47,Howard,ESPN Men's College Basketball Scoreboard,Mid-Eastern Athletic Conference,15,8,7,0.533333,1079,1065,14,71.933,71.0,W1
 2026-12-30,48,Delaware,ESPN Men's College Basketball Scoreboard,Conference USA,14,9,5,0.642857,1082,948,134,77.286,67.714,W1
@@ -21599,17 +21599,17 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,130,Michigan,ESPN Men's College Basketball Scoreboard,Big Ten Conference,14,9,5,0.642857,1218,1079,139,87.0,77.071,W3
 2026-12-30,135,Minnesota,ESPN Men's College Basketball Scoreboard,Big Ten Conference,14,10,4,0.714286,1134,922,212,81.0,65.857,W3
 2026-12-30,139,Saint Louis,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,15,10,5,0.666667,1333,1108,225,88.867,73.867,L1
-2026-12-30,140,Kansas City,ESPN Men's College Basketball Scoreboard,Summit League,15,8,7,0.533333,1111,1094,17,74.067,72.933,W2
+2026-12-30,140,Kansas City,ESPN Men's College Basketball Scoreboard,Summit League,16,9,7,0.5625,1199,1167,32,74.938,72.938,W3
 2026-12-30,142,Missouri,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,8,6,0.571429,1147,992,155,81.929,70.857,W1
 2026-12-30,145,Ole Miss,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,13,1,0.928571,1193,850,343,85.214,60.714,W7
 2026-12-30,147,Montana State,ESPN Men's College Basketball Scoreboard,Big Sky Conference,12,6,6,0.5,990,809,181,82.5,67.417,W2
 2026-12-30,149,Montana,ESPN Men's College Basketball Scoreboard,Big Sky Conference,12,6,6,0.5,846,808,38,70.5,67.333,W1
 2026-12-30,150,Duke,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,14,12,2,0.857143,1146,877,269,81.857,62.643,W9
-2026-12-30,151,East Carolina,ESPN Men's College Basketball Scoreboard,American Athletic Conference,13,5,8,0.384615,977,961,16,75.154,73.923,L3
+2026-12-30,151,East Carolina,ESPN Men's College Basketball Scoreboard,American Athletic Conference,14,5,9,0.357143,1050,1050,0,75.0,75.0,L4
 2026-12-30,152,NC State,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,15,10,5,0.666667,1225,1036,189,81.667,69.067,L1
 2026-12-30,153,North Carolina,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,14,10,4,0.714286,1136,1011,125,81.143,72.214,W2
 2026-12-30,154,Wake Forest,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,14,10,4,0.714286,1172,976,196,83.714,69.714,W1
-2026-12-30,155,North Dakota,ESPN Men's College Basketball Scoreboard,Summit League,16,8,8,0.5,1208,1268,-60,75.5,79.25,L2
+2026-12-30,155,North Dakota,ESPN Men's College Basketball Scoreboard,Summit League,17,9,8,0.529412,1337,1336,1,78.647,78.588,W1
 2026-12-30,156,Creighton,ESPN Men's College Basketball Scoreboard,Big East Conference,14,10,4,0.714286,1141,1032,109,81.5,73.714,L1
 2026-12-30,158,Nebraska,ESPN Men's College Basketball Scoreboard,Big Ten Conference,14,13,1,0.928571,1250,909,341,89.286,64.929,W6
 2026-12-30,159,Dartmouth,ESPN Men's College Basketball Scoreboard,Ivy League,14,7,7,0.5,1119,984,135,79.929,70.286,L1
@@ -21631,7 +21631,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,198,Oral Roberts,ESPN Men's College Basketball Scoreboard,Summit League,14,7,7,0.5,1074,996,78,76.714,71.143,L1
 2026-12-30,201,Oklahoma,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,9,5,0.642857,1029,911,118,73.5,65.071,W1
 2026-12-30,202,Tulsa,ESPN Men's College Basketball Scoreboard,American Athletic Conference,15,10,5,0.666667,1239,978,261,82.6,65.2,L1
-2026-12-30,204,Oregon State,ESPN Men's College Basketball Scoreboard,Pac-12 Conference,15,13,2,0.866667,1375,1150,225,91.667,76.667,L2
+2026-12-30,204,Oregon State,ESPN Men's College Basketball Scoreboard,Pac-12 Conference,16,14,2,0.875,1484,1200,284,92.75,75.0,W1
 2026-12-30,213,Penn State,ESPN Men's College Basketball Scoreboard,Big Ten Conference,14,9,5,0.642857,1084,1016,68,77.429,72.571,L1
 2026-12-30,218,Temple,ESPN Men's College Basketball Scoreboard,American Athletic Conference,15,8,7,0.533333,1203,1104,99,80.2,73.6,L1
 2026-12-30,219,Pennsylvania,ESPN Men's College Basketball Scoreboard,Ivy League,15,10,5,0.666667,1186,1137,49,79.067,75.8,L1
@@ -21643,7 +21643,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,231,Furman,ESPN Men's College Basketball Scoreboard,Southern Conference,16,13,3,0.8125,1388,1146,242,86.75,71.625,W1
 2026-12-30,232,Charleston,ESPN Men's College Basketball Scoreboard,Coastal Athletic Association,14,8,6,0.571429,1232,1074,158,88.0,76.714,L1
 2026-12-30,233,South Dakota,ESPN Men's College Basketball Scoreboard,Summit League,16,8,8,0.5,1208,1132,76,75.5,70.75,L1
-2026-12-30,235,Memphis,ESPN Men's College Basketball Scoreboard,American Athletic Conference,13,8,5,0.615385,1086,1028,58,83.538,79.077,W1
+2026-12-30,235,Memphis,ESPN Men's College Basketball Scoreboard,American Athletic Conference,14,9,5,0.642857,1175,1101,74,83.929,78.643,W2
 2026-12-30,236,Chattanooga,ESPN Men's College Basketball Scoreboard,Southern Conference,15,8,7,0.533333,1224,1068,156,81.6,71.2,L3
 2026-12-30,238,Vanderbilt,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,14,0,1.0,1292,882,410,92.286,63.0,W14
 2026-12-30,239,Baylor,ESPN Men's College Basketball Scoreboard,Big 12 Conference,13,10,3,0.769231,1112,836,276,85.538,64.308,W5
@@ -21773,7 +21773,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,2344,Longwood,ESPN Men's College Basketball Scoreboard,Big South Conference,16,9,7,0.5625,1343,1197,146,83.938,74.812,W1
 2026-12-30,2348,Louisiana Tech,ESPN Men's College Basketball Scoreboard,Sun Belt Conference,15,10,5,0.666667,1032,936,96,68.8,62.4,W1
 2026-12-30,2349,UMass Lowell,ESPN Men's College Basketball Scoreboard,America East Conference,16,9,7,0.5625,1204,1065,139,75.25,66.562,W1
-2026-12-30,2350,Loyola Chicago,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,13,8,5,0.615385,975,866,109,75.0,66.615,L1
+2026-12-30,2350,Loyola Chicago,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,14,8,6,0.571429,1068,964,104,76.286,68.857,L2
 2026-12-30,2351,Loyola Marymount,ESPN Men's College Basketball Scoreboard,West Coast Conference,16,8,8,0.5,1197,1145,52,74.812,71.562,W2
 2026-12-30,2352,Loyola Maryland,ESPN Men's College Basketball Scoreboard,Patriot League,13,3,10,0.230769,845,969,-124,65.0,74.538,L3
 2026-12-30,2363,Manhattan,ESPN Men's College Basketball Scoreboard,Metro Conference,14,7,7,0.5,1000,1028,-28,71.429,73.429,W4
@@ -21787,7 +21787,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,2393,Middle Tennessee,ESPN Men's College Basketball Scoreboard,Conference USA,14,9,5,0.642857,1103,1017,86,78.786,72.643,W2
 2026-12-30,2400,Mississippi Valley State,ESPN Men's College Basketball Scoreboard,Southwestern Athletic Conference,14,0,14,0.0,820,1210,-390,58.571,86.429,L14
 2026-12-30,2405,Monmouth,ESPN Men's College Basketball Scoreboard,Coastal Athletic Association,14,2,12,0.142857,911,1067,-156,65.071,76.214,W1
-2026-12-30,2413,Morehead State,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,15,7,8,0.466667,1166,1126,40,77.733,75.067,W2
+2026-12-30,2413,Morehead State,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,16,7,9,0.4375,1233,1210,23,77.062,75.625,L1
 2026-12-30,2415,Morgan State,ESPN Men's College Basketball Scoreboard,Mid-Eastern Athletic Conference,15,4,11,0.266667,1050,1208,-158,70.0,80.533,L10
 2026-12-30,2426,Navy,ESPN Men's College Basketball Scoreboard,Patriot League,15,8,7,0.533333,1008,1025,-17,67.2,68.333,W1
 2026-12-30,2427,UNC Asheville,ESPN Men's College Basketball Scoreboard,Big South Conference,16,6,10,0.375,1252,1244,8,78.25,77.75,W1
@@ -21837,7 +21837,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,2547,Seattle U,ESPN Men's College Basketball Scoreboard,West Coast Conference,15,11,4,0.733333,1184,981,203,78.933,65.4,L1
 2026-12-30,2550,Seton Hall,ESPN Men's College Basketball Scoreboard,Big East Conference,15,12,3,0.8,1089,941,148,72.6,62.733,L2
 2026-12-30,2561,Siena,ESPN Men's College Basketball Scoreboard,Metro Conference,15,11,4,0.733333,1299,1263,36,86.6,84.2,W1
-2026-12-30,2565,SIU Edwardsville,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,15,7,8,0.466667,1070,988,82,71.333,65.867,L2
+2026-12-30,2565,SIU Edwardsville,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,16,8,8,0.5,1144,1050,94,71.5,65.625,W1
 2026-12-30,2567,SMU,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,14,12,2,0.857143,1183,983,200,84.5,70.214,W6
 2026-12-30,2569,South Carolina State,ESPN Men's College Basketball Scoreboard,Mid-Eastern Athletic Conference,15,4,11,0.266667,1025,1171,-146,68.333,78.067,L5
 2026-12-30,2571,South Dakota State,ESPN Men's College Basketball Scoreboard,Summit League,16,11,5,0.6875,1271,1131,140,79.438,70.688,L1
@@ -21853,7 +21853,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,2623,Missouri State,ESPN Men's College Basketball Scoreboard,Conference USA,11,5,6,0.454545,743,755,-12,67.545,68.636,L6
 2026-12-30,2627,Tarleton State,ESPN Men's College Basketball Scoreboard,United Athletic Conference,15,10,5,0.666667,1140,1087,53,76.0,72.467,W2
 2026-12-30,2628,TCU,ESPN Men's College Basketball Scoreboard,Big 12 Conference,14,12,2,0.857143,1231,991,240,87.929,70.786,W7
-2026-12-30,2630,UT Martin,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,16,9,7,0.5625,1366,1126,240,85.375,70.375,L1
+2026-12-30,2630,UT Martin,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,17,10,7,0.588235,1450,1193,257,85.294,70.176,W1
 2026-12-30,2633,Tennessee,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,11,3,0.785714,1045,873,172,74.643,62.357,W3
 2026-12-30,2634,Tennessee State,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,11,7,4,0.636364,956,785,171,86.909,71.364,W5
 2026-12-30,2635,Tennessee Tech,ESPN Men's College Basketball Scoreboard,Southern Conference,16,13,3,0.8125,1578,1288,290,98.625,80.5,W3
@@ -21887,7 +21887,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2026-12-30,2755,Grambling,ESPN Men's College Basketball Scoreboard,Southwestern Athletic Conference,14,8,6,0.571429,1082,1062,20,77.286,75.857,W2
 2026-12-30,2771,Merrimack,ESPN Men's College Basketball Scoreboard,Metro Conference,14,6,8,0.428571,898,936,-38,64.143,66.857,W2
 2026-12-30,2803,Bryant,ESPN Men's College Basketball Scoreboard,America East Conference,16,6,10,0.375,1066,1149,-83,66.625,71.812,L2
-2026-12-30,2815,Lindenwood,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,14,5,9,0.357143,1095,984,111,78.214,70.286,L2
+2026-12-30,2815,Lindenwood,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,15,5,10,0.333333,1157,1058,99,77.133,70.533,L3
 2026-12-30,2837,East Texas A&M,ESPN Men's College Basketball Scoreboard,Southland Conference,14,4,10,0.285714,1014,1164,-150,72.429,83.143,L7
 2026-12-30,2856,California Baptist,ESPN Men's College Basketball Scoreboard,Big West Conference,12,5,7,0.416667,832,937,-105,69.333,78.083,L2
 2026-12-30,2870,Purdue Fort Wayne,ESPN Men's College Basketball Scoreboard,Horizon League,15,7,8,0.466667,1088,1067,21,72.533,71.133,L2
