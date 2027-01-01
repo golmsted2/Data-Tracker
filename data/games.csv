@@ -2909,6 +2909,7 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-30,401911563,false,2565,SIU Edwardsville,Ohio Valley Conference,74,2815,Lindenwood,Ohio Valley Conference,62,2565,2815,12,136
 2026-12-30,401927749,false,235,Memphis,American Athletic Conference,89,151,East Carolina,American Athletic Conference,73,235,151,16,162
 2026-12-30,401929195,false,204,Oregon State,Pac-12 Conference,109,2848,Western Oregon Wolves,Outside roster,50,204,2848,59,159
+2026-12-31,401920583,false,2086,Butler,Big East Conference,60,41,UConn,Big East Conference,72,41,2086,12,132
 2026-12-31,401932056,false,47,Howard,Mid-Eastern Athletic Conference,100,2075,Bowie State Bulldogs,Outside roster,69,47,2075,31,169
 2026-12-31,401926829,false,2261,Hampton,Coastal Athletic Association,88,131784,Regent Regent Royals,Outside roster,73,2261,131784,15,161
 2026-12-31,401924709,false,171,Columbia,Ivy League,112,108862,Sarah Lawrence Gryphons,Outside roster,52,171,108862,60,164
@@ -2943,5 +2944,15 @@ date,event_id,neutral_site,home_id,home_team,home_conference,home_score,away_id,
 2026-12-31,401922259,false,2697,West Florida,Atlantic Sun Conference,69,2198,Eastern Kentucky,United Athletic Conference,70,2198,2697,1,139
 2026-12-31,401920582,false,156,Creighton,Big East Conference,91,269,Marquette,Big East Conference,81,156,269,10,172
 2026-12-31,401917387,false,2239,Cal State Fullerton,Big West Conference,92,28,UC San Diego,Big West Conference,101,28,2239,9,193
+2026-12-31,401917386,false,27,UC Riverside,Big West Conference,70,13,Cal Poly,Big West Conference,73,13,27,3,143
 2026-12-31,401913426,false,331,Eastern Washington,Big Sky Conference,93,253,Southern Utah,Big Sky Conference,84,331,253,9,177
 2026-12-31,401905604,false,55,Jacksonville State,Conference USA,62,2393,Middle Tennessee,Conference USA,61,55,2393,1,123
+2026-12-31,401927752,false,2226,Florida Atlantic,American Athletic Conference,82,2429,Charlotte,American Athletic Conference,77,2226,2429,5,159
+2026-12-31,401917388,false,299,Long Beach State,Big West Conference,51,300,UC Irvine,Big West Conference,59,300,299,8,110
+2026-12-31,401913428,false,149,Montana,Big Sky Conference,80,2458,Northern Colorado,Big Sky Conference,71,149,2458,9,151
+2026-12-31,401905605,false,338,Kennesaw State,Conference USA,61,98,Western Kentucky,Conference USA,65,98,338,4,126
+2026-12-31,401927753,false,2724,Wichita State,American Athletic Conference,80,249,North Texas,American Athletic Conference,78,2724,249,2,158
+2026-12-31,401924727,false,2250,Gonzaga,Pac-12 Conference,112,172,Cornell,Ivy League,66,2250,172,46,178
+2026-12-31,401911711,false,88,Southern Indiana,Ohio Valley Conference,67,2634,Tennessee State,Ohio Valley Conference,80,2634,88,13,147
+2026-12-31,401917389,false,2856,California Baptist,Big West Conference,57,2540,UC Santa Barbara,Big West Conference,64,2540,2856,7,121
+2026-12-31,401913427,false,70,Idaho,Big Sky Conference,94,3101,Utah Tech,Big Sky Conference,76,70,3101,18,170
