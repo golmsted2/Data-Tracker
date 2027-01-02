@@ -22304,13 +22304,13 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,71,Bradley,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,14,5,9,0.357143,899,887,12,64.214,63.357,W1
 2027-01-01,77,Northwestern,ESPN Men's College Basketball Scoreboard,Big Ten Conference,14,7,7,0.5,983,1013,-30,70.214,72.357,W1
 2027-01-01,79,Southern Illinois,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,14,7,7,0.5,1114,1055,59,79.571,75.357,L2
-2027-01-01,82,UIC,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,15,10,5,0.666667,1149,983,166,76.6,65.533,L1
+2027-01-01,82,UIC,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,16,10,6,0.625,1215,1061,154,75.938,66.312,L2
 2027-01-01,84,Indiana,ESPN Men's College Basketball Scoreboard,Big Ten Conference,14,14,0,1.0,1224,932,292,87.429,66.571,W14
 2027-01-01,85,IU Indianapolis,ESPN Men's College Basketball Scoreboard,Horizon League,15,9,6,0.6,1241,1156,85,82.733,77.067,W3
 2027-01-01,87,Notre Dame,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,15,12,3,0.8,1223,1041,182,81.533,69.4,W4
 2027-01-01,88,Southern Indiana,ESPN Men's College Basketball Scoreboard,Ohio Valley Conference,16,6,10,0.375,1204,1185,19,75.25,74.062,L1
 2027-01-01,91,Bellarmine,ESPN Men's College Basketball Scoreboard,Atlantic Sun Conference,17,9,8,0.529412,1213,1209,4,71.353,71.118,L1
-2027-01-01,93,Murray State,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,14,13,1,0.928571,1274,949,325,91.0,67.786,W8
+2027-01-01,93,Murray State,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,15,14,1,0.933333,1362,1016,346,90.8,67.733,W9
 2027-01-01,94,Northern Kentucky,ESPN Men's College Basketball Scoreboard,Horizon League,15,8,7,0.533333,1139,1147,-8,75.933,76.467,L1
 2027-01-01,96,Kentucky,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,11,3,0.785714,1120,971,149,80.0,69.357,W7
 2027-01-01,97,Louisville,ESPN Men's College Basketball Scoreboard,Atlantic Coast Conference,14,10,4,0.714286,1119,1009,110,79.929,72.071,W3
@@ -22421,7 +22421,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,324,Coastal Carolina,ESPN Men's College Basketball Scoreboard,Sun Belt Conference,16,8,8,0.5,1172,1178,-6,73.25,73.625,L2
 2027-01-01,325,Cleveland State,ESPN Men's College Basketball Scoreboard,Horizon League,14,6,8,0.428571,1005,1124,-119,71.786,80.286,L3
 2027-01-01,326,Texas State,ESPN Men's College Basketball Scoreboard,Pac-12 Conference,16,14,2,0.875,1309,1009,300,81.812,63.062,W1
-2027-01-01,328,Utah State,ESPN Men's College Basketball Scoreboard,Pac-12 Conference,14,12,2,0.857143,1311,964,347,93.643,68.857,W1
+2027-01-01,328,Utah State,ESPN Men's College Basketball Scoreboard,Pac-12 Conference,15,13,2,0.866667,1398,1021,377,93.2,68.067,W2
 2027-01-01,331,Eastern Washington,ESPN Men's College Basketball Scoreboard,Big Sky Conference,15,6,9,0.4,1158,1193,-35,77.2,79.533,W1
 2027-01-01,333,Alabama,ESPN Men's College Basketball Scoreboard,Southeastern Conference,14,9,5,0.642857,1234,1140,94,88.143,81.429,W1
 2027-01-01,338,Kennesaw State,ESPN Men's College Basketball Scoreboard,Conference USA,13,9,4,0.692308,1130,914,216,86.923,70.308,L1
@@ -22445,7 +22445,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,2032,Arkansas State,ESPN Men's College Basketball Scoreboard,Sun Belt Conference,16,12,4,0.75,1472,1283,189,92.0,80.188,L1
 2027-01-01,2046,Austin Peay,ESPN Men's College Basketball Scoreboard,United Athletic Conference,15,6,9,0.4,1132,1120,12,75.467,74.667,L1
 2027-01-01,2050,Ball State,ESPN Men's College Basketball Scoreboard,Mid-American Conference,13,5,8,0.384615,958,912,46,73.692,70.154,W1
-2027-01-01,2057,Belmont,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,15,9,6,0.6,1062,998,64,70.8,66.533,L2
+2027-01-01,2057,Belmont,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,16,10,6,0.625,1140,1064,76,71.25,66.5,W1
 2027-01-01,2065,Bethune-Cookman,ESPN Men's College Basketball Scoreboard,Southwestern Athletic Conference,14,2,12,0.142857,962,1109,-147,68.714,79.214,L2
 2027-01-01,2066,Binghamton,ESPN Men's College Basketball Scoreboard,America East Conference,14,9,5,0.642857,981,988,-7,70.071,70.571,W1
 2027-01-01,2083,Bucknell,ESPN Men's College Basketball Scoreboard,Patriot League,15,5,10,0.333333,1016,1134,-118,67.733,75.6,L1
@@ -22457,7 +22457,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,2115,Central Connecticut,ESPN Men's College Basketball Scoreboard,Northeast Conference,14,7,7,0.5,933,936,-3,66.643,66.857,W1
 2027-01-01,2116,UCF,ESPN Men's College Basketball Scoreboard,Big 12 Conference,14,8,6,0.571429,1151,1042,109,82.214,74.429,W1
 2027-01-01,2117,Central Michigan,ESPN Men's College Basketball Scoreboard,Mid-American Conference,13,5,8,0.384615,974,1043,-69,74.923,80.231,W1
-2027-01-01,2127,Charleston Southern,ESPN Men's College Basketball Scoreboard,Big South Conference,16,7,9,0.4375,1274,1228,46,79.625,76.75,L2
+2027-01-01,2127,Charleston Southern,ESPN Men's College Basketball Scoreboard,Big South Conference,17,8,9,0.470588,1349,1299,50,79.353,76.412,W1
 2027-01-01,2130,Chicago State,ESPN Men's College Basketball Scoreboard,Northeast Conference,15,4,11,0.266667,896,1150,-254,59.733,76.667,L4
 2027-01-01,2132,Cincinnati,ESPN Men's College Basketball Scoreboard,Big 12 Conference,14,13,1,0.928571,1127,876,251,80.5,62.571,W11
 2027-01-01,2142,Colgate,ESPN Men's College Basketball Scoreboard,Patriot League,15,8,7,0.533333,1080,1010,70,72.0,67.333,W1
@@ -22467,7 +22467,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,2169,Delaware State,ESPN Men's College Basketball Scoreboard,Mid-Eastern Athletic Conference,15,6,9,0.4,1069,1135,-66,71.267,75.667,L1
 2027-01-01,2172,Denver,ESPN Men's College Basketball Scoreboard,West Coast Conference,16,6,10,0.375,1134,1137,-3,70.875,71.062,L1
 2027-01-01,2174,Detroit Mercy,ESPN Men's College Basketball Scoreboard,Horizon League,12,2,10,0.166667,813,1023,-210,67.75,85.25,L2
-2027-01-01,2181,Drake,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,15,8,7,0.533333,1108,1046,62,73.867,69.733,L1
+2027-01-01,2181,Drake,ESPN Men's College Basketball Scoreboard,Missouri Valley Conference,16,8,8,0.5,1175,1134,41,73.438,70.875,L2
 2027-01-01,2182,Drexel,ESPN Men's College Basketball Scoreboard,Coastal Athletic Association,15,8,7,0.533333,1082,1068,14,72.133,71.2,L1
 2027-01-01,2184,Duquesne,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,15,9,6,0.6,1096,1031,65,73.067,68.733,L1
 2027-01-01,2193,East Tennessee State,ESPN Men's College Basketball Scoreboard,Southern Conference,16,11,5,0.6875,1244,1137,107,77.75,71.062,W4
@@ -22475,7 +22475,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,2198,Eastern Kentucky,ESPN Men's College Basketball Scoreboard,United Athletic Conference,15,7,8,0.466667,1244,1178,66,82.933,78.533,W1
 2027-01-01,2199,Eastern Michigan,ESPN Men's College Basketball Scoreboard,Mid-American Conference,13,8,5,0.615385,956,818,138,73.538,62.923,W1
 2027-01-01,2210,Elon,ESPN Men's College Basketball Scoreboard,Coastal Athletic Association,15,7,8,0.466667,1136,1118,18,75.733,74.533,L2
-2027-01-01,2217,Fairfield,ESPN Men's College Basketball Scoreboard,Metro Conference,14,9,5,0.642857,967,963,4,69.071,68.786,L1
+2027-01-01,2217,Fairfield,ESPN Men's College Basketball Scoreboard,Metro Conference,15,10,5,0.666667,1054,1030,24,70.267,68.667,W1
 2027-01-01,2226,Florida Atlantic,ESPN Men's College Basketball Scoreboard,American Athletic Conference,15,9,6,0.6,1214,1157,57,80.933,77.133,W2
 2027-01-01,2229,Florida International,ESPN Men's College Basketball Scoreboard,Conference USA,14,10,4,0.714286,1223,1072,151,87.357,76.571,W4
 2027-01-01,2230,Fordham,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,15,13,2,0.866667,1187,999,188,79.133,66.6,W8
@@ -22500,7 +22500,7 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,2329,Lehigh,ESPN Men's College Basketball Scoreboard,Patriot League,14,6,8,0.428571,1044,1020,24,74.571,72.857,L3
 2027-01-01,2330,Le Moyne,ESPN Men's College Basketball Scoreboard,Northeast Conference,16,6,10,0.375,1164,1156,8,72.75,72.25,W1
 2027-01-01,2335,Liberty,ESPN Men's College Basketball Scoreboard,Conference USA,14,10,4,0.714286,1190,948,242,85.0,67.714,W5
-2027-01-01,2344,Longwood,ESPN Men's College Basketball Scoreboard,Big South Conference,16,9,7,0.5625,1343,1197,146,83.938,74.812,W1
+2027-01-01,2344,Longwood,ESPN Men's College Basketball Scoreboard,Big South Conference,17,9,8,0.529412,1414,1272,142,83.176,74.824,L1
 2027-01-01,2348,Louisiana Tech,ESPN Men's College Basketball Scoreboard,Sun Belt Conference,16,11,5,0.6875,1118,1004,114,69.875,62.75,W2
 2027-01-01,2349,UMass Lowell,ESPN Men's College Basketball Scoreboard,America East Conference,16,9,7,0.5625,1204,1065,139,75.25,66.562,W1
 2027-01-01,2350,Loyola Chicago,ESPN Men's College Basketball Scoreboard,Atlantic 10 Conference,14,8,6,0.571429,1068,964,104,76.286,68.857,L2
@@ -22548,13 +22548,13 @@ date,item_id,item,source,conference,games_played,wins,losses,win_pct,points_for,
 2027-01-01,2501,Portland,ESPN Men's College Basketball Scoreboard,West Coast Conference,16,8,8,0.5,1341,1234,107,83.812,77.125,W2
 2027-01-01,2502,Portland State,ESPN Men's College Basketball Scoreboard,Big Sky Conference,15,9,6,0.6,1288,1073,215,85.867,71.533,L2
 2027-01-01,2504,Prairie View A&M,ESPN Men's College Basketball Scoreboard,Southwestern Athletic Conference,14,4,10,0.285714,990,1136,-146,70.714,81.143,L2
-2027-01-01,2506,Presbyterian,ESPN Men's College Basketball Scoreboard,Big South Conference,15,7,8,0.466667,1192,1131,61,79.467,75.4,W1
+2027-01-01,2506,Presbyterian,ESPN Men's College Basketball Scoreboard,Big South Conference,16,7,9,0.4375,1261,1208,53,78.812,75.5,L1
 2027-01-01,2507,Providence,ESPN Men's College Basketball Scoreboard,Big East Conference,15,9,6,0.6,1117,994,123,74.467,66.267,W1
 2027-01-01,2509,Purdue,ESPN Men's College Basketball Scoreboard,Big Ten Conference,15,9,6,0.6,1147,1021,126,76.467,68.067,W5
 2027-01-01,2511,Queens University,ESPN Men's College Basketball Scoreboard,Atlantic Sun Conference,17,9,8,0.529412,1402,1477,-75,82.471,86.882,W1
 2027-01-01,2514,Quinnipiac,ESPN Men's College Basketball Scoreboard,Metro Conference,15,6,9,0.4,1015,1134,-119,67.667,75.6,W2
-2027-01-01,2515,Radford,ESPN Men's College Basketball Scoreboard,Big South Conference,16,7,9,0.4375,1198,1131,67,74.875,70.688,L1
-2027-01-01,2520,Rider,ESPN Men's College Basketball Scoreboard,Metro Conference,13,3,10,0.230769,848,1013,-165,65.231,77.923,L3
+2027-01-01,2515,Radford,ESPN Men's College Basketball Scoreboard,Big South Conference,17,8,9,0.470588,1275,1200,75,75.0,70.588,W1
+2027-01-01,2520,Rider,ESPN Men's College Basketball Scoreboard,Metro Conference,14,3,11,0.214286,915,1100,-185,65.357,78.571,L4
 2027-01-01,2523,Robert Morris,ESPN Men's College Basketball Scoreboard,Horizon League,15,4,11,0.266667,961,1093,-132,64.067,72.867,W1
 2027-01-01,2529,Sacred Heart,ESPN Men's College Basketball Scoreboard,Metro Conference,15,5,10,0.333333,1158,1202,-44,77.2,80.133,W1
 2027-01-01,2534,Sam Houston,ESPN Men's College Basketball Scoreboard,Conference USA,15,8,7,0.533333,1181,1134,47,78.733,75.6,L1
